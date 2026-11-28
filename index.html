@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Welcome to Cassandra's workspace</title>
+  <meta name="description" content="Cassandra's workspace — welcome.">
+  <style>
+    :root {
+      --ink: oklch(0.2 0.01 60);
+      --ink-soft: oklch(0.45 0.01 60);
+      --paper-top: oklch(0.985 0.008 80);
+      --paper-bottom: oklch(0.93 0.025 55);
+      --accent: oklch(0.55 0.15 35);
+      --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+      --mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+    }
+
+    * { box-sizing: border-box; margin: 0; }
+
+    html, body { min-height: 100%; }
+
+    body {
+      min-height: 100vh;
+      min-height: 100dvh;
+      display: grid;
+      grid-template-rows: auto 1fr auto;
+      gap: 2rem;
+      padding: clamp(1.5rem, 5vw, 4rem);
+      color: var(--ink);
+      font-family: var(--serif);
+      background:
+        radial-gradient(120% 80% at 100% 0%, oklch(0.96 0.03 70 / 0.9), transparent 60%),
+        linear-gradient(170deg, var(--paper-top) 0%, var(--paper-bottom) 100%);
+      background-attachment: fixed;
+      overflow-x: hidden;
+    }
+
+    a { color: var(--accent); }
+    a:hover { color: var(--ink); }
+
+    .meta {
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+      font-family: var(--mono);
+      font-size: 0.75rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--ink-soft);
+    }
+
+    main {
+      align-self: center;
+      min-width: 0;
+    }
+
+    .kicker {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      margin-bottom: clamp(1rem, 3vw, 2rem);
+      font-family: var(--mono);
+      font-size: 0.8rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+    .kicker::before {
+      content: "";
+      width: 2.5rem;
+      height: 2px;
+      background: currentColor;
+    }
+
+    h1 {
+      font-size: clamp(2.75rem, 11vw, 8.5rem);
+      font-weight: 700;
+      line-height: 0.95;
+      letter-spacing: -0.03em;
+      max-width: 11ch;
+      overflow-wrap: break-word;
+      text-wrap: balance;
+    }
+    h1 em {
+      font-style: italic;
+      font-weight: 400;
+      color: var(--accent);
+    }
+
+    footer {
+      font-size: 1.05rem;
+      line-height: 1.5;
+      color: var(--ink-soft);
+      max-width: 36ch;
+      text-wrap: pretty;
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .kicker, h1, footer {
+        animation: rise 900ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+      }
+      h1 { animation-delay: 120ms; }
+      footer { animation-delay: 320ms; }
+      @keyframes rise {
+        from { opacity: 0; transform: translateY(14px); }
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="meta">
+    <span>Workspace</span>
+    <span>Nº 001</span>
+  </header>
+
+  <main>
+    <p class="kicker">Onboarding</p>
+    <h1>Welcome to <em>Cassandra's</em> workspace</h1>
+  </main>
+
+  <footer>
+    <p>Everything is set up and ready. Make yourself at home.</p>
+  </footer>
+</body>
+</html>
