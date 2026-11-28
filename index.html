@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Welcome to Machina — Machina Starter (Bigdawgsales)</title>
+  <meta name="description" content="Welcome to Machina - AI Agents for Sports - Machina Starter (Bigdawgsales)">
+  <style>
+    :root {
+      --ink: oklch(0.2 0.01 60);
+      --muted: oklch(0.45 0.01 60);
+      --paper: oklch(0.975 0.008 80);
+      --paper-2: oklch(0.93 0.025 70);
+      --accent: oklch(0.58 0.17 35);
+      --rule: oklch(0.2 0.01 60 / 0.15);
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body { margin: 0; height: 100%; }
+    body {
+      min-height: 100vh;
+      display: flex;
+      color: var(--ink);
+      background:
+        radial-gradient(120% 80% at 100% 0%, var(--paper-2) 0%, transparent 60%),
+        linear-gradient(180deg, var(--paper) 0%, oklch(0.955 0.012 75) 100%);
+      font-family: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+    a { color: var(--accent); }
+    a:hover { color: var(--ink); }
+    main {
+      width: 100%;
+      max-width: 72rem;
+      margin: auto;
+      padding: clamp(2.5rem, 8vw, 7rem) clamp(1.5rem, 6vw, 5rem);
+      display: grid;
+      gap: clamp(1.75rem, 4vw, 3rem);
+    }
+    .kicker {
+      display: flex;
+      align-items: center;
+      gap: 0.875rem;
+      margin: 0;
+      font: 600 0.75rem/1 ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    .kicker::before {
+      content: "";
+      width: 2.5rem;
+      height: 2px;
+      background: var(--accent);
+    }
+    h1 {
+      margin: 0;
+      font-weight: 700;
+      font-size: clamp(3rem, 11vw, 8.5rem);
+      line-height: 0.92;
+      letter-spacing: -0.035em;
+      text-wrap: balance;
+    }
+    h1 em {
+      font-style: italic;
+      font-weight: 400;
+      color: var(--accent);
+    }
+    .lede {
+      margin: 0;
+      max-width: 34ch;
+      font-size: clamp(1.25rem, 2.6vw, 1.75rem);
+      line-height: 1.35;
+      color: var(--ink);
+      text-wrap: pretty;
+    }
+    footer {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.75rem 2rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--rule);
+      font: 500 0.8125rem/1.4 ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .reveal { animation: rise 0.9s cubic-bezier(.2,.7,.2,1) both; }
+      .reveal:nth-child(2) { animation-delay: 0.08s; }
+      .reveal:nth-child(3) { animation-delay: 0.18s; }
+      .reveal:nth-child(4) { animation-delay: 0.3s; }
+      @keyframes rise {
+        from { opacity: 0; transform: translateY(14px); }
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="kicker reveal">Machina Starter &middot; Bigdawgsales</p>
+    <h1 class="reveal">Welcome to <em>Machina</em></h1>
+    <p class="lede reveal">AI Agents for Sports.</p>
+    <footer class="reveal">
+      <span>Machina Starter (Bigdawgsales)</span>
+      <span>machina.gg</span>
+    </footer>
+  </main>
+</body>
+</html>
