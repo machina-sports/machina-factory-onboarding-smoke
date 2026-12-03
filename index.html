@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Welcome to lsmf</title>
+  <style>
+    :root {
+      --ink: oklch(0.2 0.01 60);
+      --muted: oklch(0.48 0.01 60);
+      --paper: oklch(0.975 0.008 80);
+      --accent: oklch(0.58 0.16 35);
+      --display: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+      --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    }
+    * { box-sizing: border-box; margin: 0; }
+    html, body { height: 100%; }
+    body {
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: clamp(2rem, 8vw, 8rem) clamp(1.5rem, 6vw, 6rem);
+      color: var(--ink);
+      font-family: var(--display);
+      background:
+        radial-gradient(120% 80% at 0% 0%, oklch(0.94 0.03 70) 0%, transparent 60%),
+        radial-gradient(90% 70% at 100% 100%, oklch(0.93 0.025 30) 0%, transparent 65%),
+        var(--paper);
+      overflow-x: hidden;
+    }
+    a { color: var(--accent); }
+    a:hover { color: var(--ink); }
+    main {
+      width: 100%;
+      max-width: 60rem;
+      display: grid;
+      gap: clamp(1.5rem, 4vw, 2.5rem);
+    }
+    .kicker {
+      font-family: var(--mono);
+      font-size: 0.75rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--muted);
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+    .kicker::after {
+      content: "";
+      flex: 0 0 3rem;
+      height: 1px;
+      background: var(--accent);
+    }
+    h1 {
+      font-weight: 700;
+      font-size: clamp(3rem, 12vw, 9rem);
+      line-height: 0.92;
+      letter-spacing: -0.035em;
+      text-wrap: balance;
+    }
+    h1 em {
+      font-style: italic;
+      color: var(--accent);
+    }
+    p {
+      max-width: 32ch;
+      font-size: clamp(1.125rem, 2.2vw, 1.375rem);
+      line-height: 1.5;
+      color: var(--muted);
+      text-wrap: pretty;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      main > * { animation: rise 0.9s cubic-bezier(.2,.7,.2,1) both; }
+      main > :nth-child(2) { animation-delay: 0.12s; }
+      main > :nth-child(3) { animation-delay: 0.24s; }
+      @keyframes rise {
+        from { opacity: 0; transform: translateY(14px); }
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="kicker">lsmf</span>
+    <h1>Welcome to <em>lsmf</em></h1>
+    <p>You're in. Everything starts here.</p>
+  </main>
+</body>
+</html>
